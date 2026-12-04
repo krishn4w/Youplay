@@ -29,6 +29,6 @@ The handoff identifies Ren’Py 8.6.2, Android 10+ and ARM64. These are reported
 4. Read the kit’s real build documentation and record its supported host environment, exact SDK/NDK/JDK and other tool versions where required, dependency acquisition steps, build commands and output locations. Do not assume a Gradle project or add speculative tasks.
 5. Run the documented development build and tests, recording commands and results. Distinguish a development build from the owner-signed public release.
 
-The original logo must also be recovered before designing the requested monochrome hero. No substitute mark or fabricated screenshots are included in this documentation update.
+The README hero embeds the original logo recovered from the checksum-verified signed APK. The UI images are unmodified screenshots supplied by the maintainer; see [asset provenance](SCREENSHOTS.md). These documentation assets do not replace the missing source kit.
 
 Publication and device-test requirements are tracked in [the release draft](../RELEASE-NOTES-DRAFT.md). No GitHub Actions workflow is part of this update.

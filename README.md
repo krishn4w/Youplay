@@ -1,8 +1,6 @@
 <div align="center">
 
-# Youplay
-
-**Your stories. Your device. Your controls.**
+<img src="docs/assets/youplay-hero.svg" alt="Youplay — your stories, your device, your controls" width="1200">
 
 An offline Android launcher for compatible local Ren’Py visual novels.
 
@@ -12,7 +10,7 @@ An offline Android launcher for compatible local Ren’Py visual novels.
 
 ## Status
 
-The public repository currently contains documentation; the source kit, original logo, build recipes and dependency notices are pending import and review. Features and requirements below follow the maintainer’s 1.0.0 handoff, not a source or build audit.
+The public repository currently contains documentation; the source kit, build recipes and dependency notices are pending import and review. Features and requirements below follow the maintainer’s 1.0.0 handoff, not a source or build audit.
 
 The signed 1.0.0 APK’s checksum and v3 signature have been verified. Testing that exact public APK on a phone, dependency review and release approval are still pending. **No public APK download is available.** See the [release draft and checklist](RELEASE-NOTES-DRAFT.md).
 
@@ -22,6 +20,16 @@ The signed 1.0.0 APK’s checksum and v3 signature have been verified. Testing t
 - Supports touch-first play with optional, hideable floating D-pad and ABXY controls, plus per-game remapping, size and opacity.
 - Organizes a local library with search, sorting, favourites, rename and reversible removal.
 - Backs up and restores saves. No games are bundled.
+
+## Screenshots
+
+<p align="center">
+  <img src="docs/assets/screenshots/library.webp" alt="Youplay library with archive and folder import, search and sorting" width="220">
+  <img src="docs/assets/screenshots/sort-library.webp" alt="Sort library by recent activity, newest imports or title" width="220">
+  <img src="docs/assets/screenshots/help.webp" alt="Youplay 1.0.0 Help showing controls and compatibility guidance" width="220">
+</p>
+
+Actual screenshots supplied by the maintainer. [View the gallery and asset provenance](docs/SCREENSHOTS.md). These do not confirm testing of the exact public APK.
 
 ## First launch
 

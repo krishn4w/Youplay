@@ -1,0 +1,25 @@
+# UI screenshots and asset provenance
+
+These are actual, unmodified screenshots supplied by the maintainer on 4 December 2026. They show the library, favourites, sort dialog and Help dialog. The Help screen identifies Youplay 1.0.0; the screenshots do not establish the installed APK’s checksum or completion of the exact-public-APK phone test.
+
+| Library | Favourites |
+| --- | --- |
+| <img src="assets/screenshots/library.webp" alt="Empty game library with import actions" width="300"> | <img src="assets/screenshots/favourites.webp" alt="Favourites filter with an empty favourites list" width="300"> |
+
+| Sort library | Help |
+| --- | --- |
+| <img src="assets/screenshots/sort-library.webp" alt="Recent activity, newest imports and title sort options" width="300"> | <img src="assets/screenshots/help.webp" alt="Youplay 1.0.0 Help and compatibility guidance" width="300"> |
+
+No game files or saves are included with these images. These captures are UI examples, not gameplay or compatibility test evidence.
+
+## Original logo and hero
+
+`assets/youplay-icon.png` was extracted unchanged from `res/drawable-nodpi-v4/youplay_icon.png` in the signed APK identified in [the release draft](../RELEASE-NOTES-DRAFT.md). It is the app’s actual four-button mark. Its SHA-256 is:
+
+```text
+25eca3ac176a75820bbcf7f47541e541e93b81b3f32319da6f75d05b95fd442d
+```
+
+`assets/youplay-hero.svg` embeds those same PNG bytes in an original black, white and gray layout with a subtle glass panel and live SVG text. The logo is not redrawn or substituted. The SVG contains no scripts, external assets or fonts.
+
+The source kit, its original resource path and third-party notices remain pending review. Extracting this single documentation asset does not establish source correspondence for the APK or complete the dependency review.

@@ -4,7 +4,7 @@
 
 An offline Android launcher for compatible local Ren’Py visual novels.
 
-[Build status](docs/BUILDING.md) · [Contribute](CONTRIBUTING.md)
+[Downloads](https://github.com/krishn4w/Youplay/releases/tag/1.0.0) · [Build status](docs/BUILDING.md)
 
 </div>
 
@@ -12,7 +12,7 @@ An offline Android launcher for compatible local Ren’Py visual novels.
 
 The public repository currently contains documentation; the source kit, build recipes and dependency notices are pending import and review. Features and requirements below follow the maintainer’s 1.0.0 handoff, not a source or build audit.
 
-The signed 1.0.0 APK’s checksum and v3 signature have been verified. Testing that exact public APK on a phone, dependency review and release approval are still pending. **No public APK download is available.** See the [release draft and checklist](RELEASE-NOTES-DRAFT.md).
+Youplay 1.0.0 is available from the release linked above. The uploaded APK’s size and SHA-256 match the locally verified, v3-signed candidate. The maintainer confirmed installation, imports, gameplay and save/reload on a phone using that exact public APK. Source and dependency review remain pending; see the [release notes draft and asset checklist](RELEASE-NOTES-DRAFT.md).
 
 ## What it does
 
@@ -29,13 +29,11 @@ The signed 1.0.0 APK’s checksum and v3 signature have been verified. Testing t
   <img src="docs/assets/screenshots/help.webp" alt="Youplay 1.0.0 Help showing controls and compatibility guidance" width="220">
 </p>
 
-Actual screenshots supplied by the maintainer. [View the gallery and asset provenance](docs/SCREENSHOTS.md). These do not confirm testing of the exact public APK.
+Actual screenshots supplied by the maintainer. [View the gallery and asset provenance](docs/SCREENSHOTS.md).
 
 ## First launch
 
-After an approved signed public APK is available:
-
-1. Install it on a compatible Android device.
+1. Download the signed APK from [the 1.0.0 release](https://github.com/krishn4w/Youplay/releases/tag/1.0.0) and install it on a compatible Android device.
 2. Select a trusted game archive or folder with Android’s file picker.
 3. Open the imported game from the library.
 4. Tap **Controls** if you want the floating overlay.

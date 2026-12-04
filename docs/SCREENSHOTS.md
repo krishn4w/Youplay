@@ -1,6 +1,6 @@
 # UI screenshots and asset provenance
 
-These are actual, unmodified screenshots supplied by the maintainer on 4 December 2026. They show the library, favourites, sort dialog and Help dialog. The Help screen identifies Youplay 1.0.0; the screenshots do not establish the installed APK’s checksum or completion of the exact-public-APK phone test.
+These are actual, unmodified screenshots supplied by the maintainer on 4 December 2026. They show the library, favourites, sort dialog and Help dialog. The Help screen identifies Youplay 1.0.0; the screenshots alone do not establish the installed APK’s checksum. The maintainer separately confirmed phone testing of the exact public APK, as recorded in [the release notes draft](../RELEASE-NOTES-DRAFT.md).
 
 | Library | Favourites |
 | --- | --- |

@@ -2,7 +2,7 @@
 
 ## Current status
 
-There is no published release or declared security support window yet. The source and dependency review remains pending. APK signature verification establishes signing integrity; it does not replace source review or device testing.
+Version 1.0.0 is published; no security support window has been declared. The source and dependency review remains pending. APK signature verification establishes signing integrity; it does not replace source review or device testing.
 
 Only import games and save backups you trust. Ren’Py game scripts can execute code; an offline launcher is not a guarantee that untrusted game content is safe.
 

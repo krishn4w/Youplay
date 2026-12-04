@@ -22,4 +22,4 @@ No game files or saves are included with these images. These captures are UI exa
 
 `assets/youplay-hero.svg` embeds those same PNG bytes in an original black, white and gray layout with a subtle glass panel and live SVG text. The logo is not redrawn or substituted. The SVG contains no scripts, external assets or fonts.
 
-The source kit, its original resource path and third-party notices remain pending review. Extracting this single documentation asset does not establish source correspondence for the APK or complete the dependency review.
+The source kit has been supplied; source publication and full build/dependency verification remain pending. Extracting this documentation asset does not establish source correspondence for the APK or complete the dependency review.

@@ -1,6 +1,6 @@
 # Youplay 1.0.0 — release draft
 
-Proposed expanded notes for the existing [1.0.0 release](https://github.com/krishn4w/Youplay/releases/tag/1.0.0). This file does not update its live description or assets. The source kit and third-party distribution review remain pending; any further release changes require explicit maintainer approval.
+Proposed expanded notes for the existing [1.0.0 release](https://github.com/krishn4w/Youplay/releases/tag/1.0.0). This file does not update its live description or assets. The source kit has been supplied; source publication and full third-party distribution review remain pending. Any further release changes require explicit maintainer approval.
 
 ## Proposed release description
 
@@ -44,7 +44,8 @@ The maintainer confirmed on 4 December 2026 that the exact public APK passed ins
 - [x] Check the local signed candidate’s size, file checksum, v3 signature and public certificate fingerprint.
 - [x] Verify the published APK’s GitHub-reported size and SHA-256 match the signed local candidate.
 - [x] Obtain maintainer confirmation that the exact public APK passed installation, imports, gameplay and save/reload on a phone.
-- [ ] Recover and inspect `Youplay-1.0.0-Public-Release-Kit.zip`, including source, original logo, notices and real build documentation.
+- [x] Receive `Youplay-1.0.0-Public-Release-Kit.zip`, including source, original logo, notices and build documentation.
+- [ ] Publish the reviewed source and verified build documentation separately from this presentation update.
 - [ ] Review source, scripts and configuration for secrets, signing material and generated artifacts before committing them.
 - [ ] Review all third-party licenses and required corresponding-source/build materials; preserve notices and confirm required distribution assets.
 - [ ] Verify the source/build relationship to the exact signed candidate and record the actual build and test results.

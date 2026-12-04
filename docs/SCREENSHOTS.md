@@ -20,6 +20,6 @@ No game files or saves are included with these images. These captures are UI exa
 25eca3ac176a75820bbcf7f47541e541e93b81b3f32319da6f75d05b95fd442d
 ```
 
-`assets/youplay-hero.svg` embeds those same PNG bytes in an original black, white and gray layout with a subtle glass panel and live SVG text. The logo is not redrawn or substituted. The SVG contains no scripts, external assets or fonts.
+`assets/youplay-hero.svg` now contains the maintainer-approved, AI-generated gothic anime banner as an embedded PNG. It uses a stylized four-button mark inspired by the app's branding; the original app icon remains unchanged in `assets/youplay-icon.png`. The banner is promotional artwork, not an app screenshot. The SVG contains no scripts or external assets.
 
 The source kit has been supplied; source publication and full build/dependency verification remain pending. Extracting this documentation asset does not establish source correspondence for the APK or complete the dependency review.

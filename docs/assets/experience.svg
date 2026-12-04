@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-labelledby="title">
+<title id="title">Youplay: Import, Play, Organise, Save</title>
+<defs><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#242424"/><stop offset="1" stop-color="#141414"/></linearGradient></defs>
+<rect width="1200" height="180" rx="22" fill="#0e0e0e"/>
+<g fill="url(#panel)" stroke="#373737"><rect x="16" y="16" width="286" height="148" rx="16"/><rect x="310" y="16" width="286" height="148" rx="16"/><rect x="604" y="16" width="286" height="148" rx="16"/><rect x="898" y="16" width="286" height="148" rx="16"/></g>
+<g fill="none" stroke="#f2f2f2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(135 33)"><path d="M4 11h15l5 5h20v26H4z"/><path d="M24 20v13m-5-5 5 5 5-5"/></g>
+<g transform="translate(429 33)"><rect x="4" y="12" width="40" height="28" rx="9"/><path d="M15 19v14m-7-7h14"/><circle cx="34" cy="22" r="1.7"/><circle cx="38" cy="30" r="1.7"/></g>
+<g transform="translate(723 33)"><rect x="6" y="8" width="15" height="15" rx="3"/><rect x="27" y="8" width="15" height="15" rx="3"/><rect x="6" y="29" width="15" height="15" rx="3"/><rect x="27" y="29" width="15" height="15" rx="3"/></g>
+<g transform="translate(1017 33)"><path d="M7 8h30l7 7v29H7z"/><path d="M15 8v15h20V8M15 44V31h20v13"/></g>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#f5f5f5" font-size="23" font-weight="700"><text x="159" y="109">Import</text><text x="453" y="109">Play</text><text x="747" y="109">Organise</text><text x="1041" y="109">Save</text></g>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ababab" font-size="14"><text x="159" y="135">ZIP · RAR · folders</text><text x="453" y="135">Touch · custom controls</text><text x="747" y="135">A personal library</text><text x="1041" y="135">Backup · restore</text></g>
+</svg>

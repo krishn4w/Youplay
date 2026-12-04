@@ -1,89 +1,101 @@
 <div align="center">
 
-# Y O U P L A Y
+<img src="docs/assets/youplay-hero.svg" alt="Youplay — Your stories. Your device. Your controls." width="1200">
 
-**Your stories. Your device. Your controls.**
+**A quiet home for your visual novels.**
 
-An offline, native Android launcher for compatible Ren’Py visual novels.
+Play compatible local Ren’Py games on Android, entirely offline.
 
-![Android](https://img.shields.io/badge/Android-10%2B-171717?style=for-the-badge&logo=android)
-![ARM64](https://img.shields.io/badge/Architecture-ARM64-171717?style=for-the-badge)
-![MIT](https://img.shields.io/badge/License-MIT-171717?style=for-the-badge)
-![Version](https://img.shields.io/badge/Version-1.0.0%20Pending-171717?style=for-the-badge)
+[![Download APK](https://img.shields.io/badge/DOWNLOAD-1.0.0-FFFFFF?style=for-the-badge&logo=android&logoColor=171717&labelColor=171717)](https://github.com/krishn4w/Youplay/releases/tag/1.0.0)
+[![MIT License](https://img.shields.io/badge/LICENSE-MIT-303030?style=for-the-badge)](LICENSE)
 
-[Features](#features) · [Compatibility](#compatibility) · [Releases](https://github.com/krishn4w/Youplay/releases) · [Report an issue](https://github.com/krishn4w/Youplay/issues)
+`ANDROID 10+` &nbsp; · &nbsp; `ARM64` &nbsp; · &nbsp; `RENPY 8.6.2` &nbsp; · &nbsp; `OFFLINE`
+
+[Explore](#experience) &nbsp; · &nbsp; [Screenshots](#screenshots) &nbsp; · &nbsp; [Compatibility](#compatibility) &nbsp; · &nbsp; [Developers](#for-developers)
 
 </div>
 
 ---
 
-## About
+## Experience
 
-Youplay brings compatible local visual novels to Android with a monochrome interface, customizable controls and an offline game library. Bring your own legally obtained games. No games are bundled or downloaded by Youplay.
+<img src="docs/assets/experience.svg" width="1200" alt="Import local games, play with custom controls, organise your library and keep your progress.">
 
-## Features
-
-| Feature | Description |
+| | |
 | :--- | :--- |
-| Archive import | ZIP, single-part RAR4/RAR5 and local folders via Android's file picker |
-| Native runtime | Ren’Py 8.6.2 integration |
-| Touch and gamepad | Optional floating D-pad and ABXY controls |
-| Custom controls | Per-game mapping, size and opacity |
-| Game library | Search, favourites, rename and sorting |
-| Library organization | Remove and restore entries without deleting saves |
-| Save management | Per-game ZIP backup, export and restore |
-| Offline experience | No account, ads or internet access requested by the app |
+| **01 · Bring your own games**<br>Import ZIP, single-part RAR4/RAR5 or local game folders through Android's file picker. | **02 · Play your way**<br>Touch-first gameplay with optional floating D-pad and ABXY controls. Adjust mapping, size and opacity per game. |
+| **03 · Make it yours**<br>Search, sort, favourite, rename, remove and restore library entries. | **04 · Keep your progress**<br>Back up and restore saves. Your library stays on your device. |
+
+## Screenshots
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center"><img src="docs/assets/screenshots/library.webp" alt="Game library with archive and folder import" width="220"><br><sub><b>01 · Library</b></sub></td>
+<td align="center"><img src="docs/assets/screenshots/favourites.webp" alt="Favourites filter" width="220"><br><sub><b>02 · Favourites</b></sub></td>
+<td align="center"><img src="docs/assets/screenshots/sort-library.webp" alt="Game sorting options" width="220"><br><sub><b>03 · Sorting</b></sub></td>
+</tr>
+</table>
+
+<sub>Actual Youplay interface captures supplied by the maintainer.</sub>
+
+[View the complete screenshot gallery →](docs/SCREENSHOTS.md)
+
+</div>
+
+## Get started
+
+**01. Install** — Get the signed APK from the [1.0.0 release](https://github.com/krishn4w/Youplay/releases/tag/1.0.0).
+
+**02. Import** — Choose a trusted ZIP, single-part RAR or game folder using Android's file picker.
+
+**03. Play** — Open a game in the library. Tap **Controls** during play if you want the floating overlay.
+
+> Only open games and save backups you trust; game scripts can execute code. No games are bundled. Private testers should keep their old installation until games and restored saves have been checked in the public edition.
 
 ## Compatibility
 
-| Requirement | Support |
+| Platform | Runtime |
 | :--- | :--- |
-| Android | 10 or newer |
-| CPU | ARM64 |
-| Graphics | OpenGL ES 3.0 |
-| Engine | Compatible Ren’Py 8 games |
-| Unsupported | Separate Ren’Py 7 runtime, Live2D, Windows-dependent games, other engines, USB play-in-place, 7z, encrypted or split archives |
+| Android 10 or newer | Ren’Py 8.6.2 |
+| 64-bit ARM (ARM64) | Compatible local visual novels |
+| ZIP, single-part RAR4/RAR5, folders | Touch and optional floating controls |
 
-Compatibility varies by game. Youplay is not a Windows emulator.
+Compatibility varies by game. Controller save/load shortcuts depend on the game.
 
-## Getting started
+<details>
+<summary><b>Current limitations</b></summary>
 
-Once a signed public APK is available:
+No general Windows EXE support, separate Ren’Py 7 runtime, Live2D, USB play-in-place, 7z, encrypted archives or split archives.
 
-1. Download it from [GitHub Releases](https://github.com/krishn4w/Youplay/releases).
-2. Install the APK on a compatible Android device.
-3. Import a trusted ZIP, RAR or game folder.
-4. Select a game and start playing.
-5. Customize controls and back up saves as needed.
+</details>
 
-Only open games and save backups you trust. Ren’Py scripts can execute code under the app's identity.
+## For developers
 
-## Release status
+**Built for players. Open for developers.**
 
-Version 1.0.0 is prepared for public release, but signing, exact-build device testing and dependency compliance checks remain pending. The unsigned APK is not an installable public release.
+Youplay is intended to help other developers learn from its original Android code. The source kit has been supplied; source publication and a verified build guide remain pending.
 
-Private testers should retain their existing installation. The public edition uses a separate application ID; export backups, re-import games and verify restored progress before removing the old app.
-
-## Development
-
-The project uses Java for the Android application, C for native archive integration, and Python-based Ren’Py runtime components. Source files, build instructions and dependency notices are pending upload.
-
-## Contributing
-
-Youplay is intended to help developers learn, experiment and collaborate. Contributions, reproducible bug reports and documentation improvements are welcome as the source becomes available.
-
-When reporting an issue, include Android version, device architecture, app version and steps to reproduce. Do not upload copyrighted game files or private save data.
+| Document | Purpose |
+| :--- | :--- |
+| [Build status](docs/BUILDING.md) | Toolchain and build verification |
+| [Contributing](CONTRIBUTING.md) | Bug reports and contributions |
+| [Security](SECURITY.md) | Responsible reporting |
+| [Release notes](RELEASE-NOTES-DRAFT.md) | Release verification and remaining checks |
 
 ## License
 
-Original Youplay code is licensed under the [MIT License](LICENSE). Third-party components remain subject to their respective licenses and notices. Youplay is an independent project and is not affiliated with Ren’Py or JoiPlay.
+Original Youplay code uses the [MIT License](LICENSE). Third-party components retain their own licenses and notices.
+
+Youplay is a standalone launcher, not an official Ren’Py or JoiPlay plugin.
 
 ---
 
 <div align="center">
 
-**Built for players. Open for developers.**
+**Y O U P L A Y** &nbsp; / &nbsp; Your stories. Your device. Your controls.
 
-[GitHub](https://github.com/krishn4w/Youplay) · [Issues](https://github.com/krishn4w/Youplay/issues)
+[Releases](https://github.com/krishn4w/Youplay/releases) &nbsp; · &nbsp; [Report an issue](https://github.com/krishn4w/Youplay/issues) &nbsp; · &nbsp; [MIT License](LICENSE)
 
 </div>

@@ -6,7 +6,7 @@
 
 Play compatible local Ren’Py games on Android, entirely offline.
 
-[![Download APK](https://img.shields.io/badge/DOWNLOAD-1.0.0-FFFFFF?style=for-the-badge&logo=android&logoColor=171717&labelColor=171717)](https://github.com/krishn4w/Youplay/releases/tag/1.0.0)
+**[Download APK · 1.0.0 · 26.9 MB](https://github.com/krishn4w/Youplay/releases/download/1.0.0/Youplay-1.0.0-arm64.apk)**
 [![MIT License](https://img.shields.io/badge/LICENSE-MIT-303030?style=for-the-badge)](LICENSE)
 
 `ANDROID 10+` &nbsp; · &nbsp; `ARM64` &nbsp; · &nbsp; `RENPY 8.6.2` &nbsp; · &nbsp; `OFFLINE`
@@ -19,7 +19,7 @@ Play compatible local Ren’Py games on Android, entirely offline.
 
 ## Experience
 
-<img src="docs/assets/experience.svg" width="1200" alt="Import local games, play with custom controls, organise your library and keep your progress.">
+<img src="docs/assets/overview.svg" width="100%" alt="Import, play, organize and preserve"/>
 
 | | |
 | :--- | :--- |
@@ -32,13 +32,16 @@ Play compatible local Ren’Py games on Android, entirely offline.
 
 <table>
 <tr>
-<td align="center"><img src="docs/assets/screenshots/library.webp" alt="Game library with archive and folder import" width="220"><br><sub><b>01 · Library</b></sub></td>
-<td align="center"><img src="docs/assets/screenshots/favourites.webp" alt="Favourites filter" width="220"><br><sub><b>02 · Favourites</b></sub></td>
-<td align="center"><img src="docs/assets/screenshots/sort-library.webp" alt="Game sorting options" width="220"><br><sub><b>03 · Sorting</b></sub></td>
+<td width="50%" align="center"><a href="docs/assets/screenshots/library.webp"><img src="docs/assets/screenshots/library.webp" width="300" alt="Library"/></a><br/><strong>Library</strong></td>
+<td width="50%" align="center"><a href="docs/assets/screenshots/favourites.webp"><img src="docs/assets/screenshots/favourites.webp" width="300" alt="Favorites"/></a><br/><strong>Favorites</strong></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="docs/assets/screenshots/sort-library.webp"><img src="docs/assets/screenshots/sort-library.webp" width="300" alt="Sorting"/></a><br/><strong>Sorting</strong></td>
+<td width="50%" align="center"><a href="docs/assets/screenshots/help.webp"><img src="docs/assets/screenshots/help.webp" width="300" alt="Help and controls"/></a><br/><strong>Help and controls</strong></td>
 </tr>
 </table>
 
-<sub>Actual Youplay interface captures supplied by the maintainer.</sub>
+<sub>Actual maintainer-provided interface previews; select each image to open the stored file.</sub>
 
 [View the complete screenshot gallery →](docs/SCREENSHOTS.md)
 
@@ -99,3 +102,6 @@ Youplay is a standalone launcher, not an official Ren’Py or JoiPlay plugin.
 [Releases](https://github.com/krishn4w/Youplay/releases) &nbsp; · &nbsp; [Report an issue](https://github.com/krishn4w/Youplay/issues) &nbsp; · &nbsp; [MIT License](LICENSE)
 
 </div>
+
+
+<sub>Part of the [KRISHN4W product collection](https://github.com/krishn4w#products). Documentation refreshed 7 December 2026.</sub>
